@@ -3,16 +3,15 @@
     <channel>
         <title>Hook</title>
         <item>
-            <title>1.3.15</title>
-            <pubDate>Mon, 14 Dec 2026 17:13:28 +0700</pubDate>
-            <sparkle:version>1.3.15</sparkle:version>
-            <sparkle:shortVersionString>1.3.15</sparkle:shortVersionString>
+            <title>1.3.16</title>
+            <pubDate>Thu, 17 Dec 2026 10:17:35 +0700</pubDate>
+            <sparkle:version>1.3.16</sparkle:version>
+            <sparkle:shortVersionString>1.3.16</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>Hook 1.3.15</h3>
-<li>Nhấn xoá ngay sau khi gõ thì bỏ dấu thanh trước, như trên iPhone: &quot;trạng&quot; xoá 1 lần thành &quot;trang&quot;, &quot;đấy&quot; thành &quot;đây&quot;. Xoá tiếp thì xoá chữ như thường</li>
-<li>Xoá lùi qua cả một từ để quay về từ trước, rồi gõ dấu tiếp được: &quot;trang&quot; thêm j thành &quot;trạng&quot;</li>
-<li>Illustrator: gõ tiếng Việt được ở ô tên file trong hộp Save As và các ô nhập chữ trong bảng điều khiển</li>]]></description>
-            <enclosure url="https://github.com/hnaht95/hooktype-dist/releases/download/v1.3.15/Hook-1.3.15.zip" length="2189604" type="application/octet-stream" sparkle:edSignature="p3rkmbvGbFywIlg0o2ig0gCXC1tmeOoJF+uPstWQm6IllmzTjln8wEwLkfY15N9/rrp0TLRbAkhukACFQh9/Cg=="/>
+            <description><![CDATA[<h3>Hook 1.3.16</h3>
+<li>Sửa lỗi: sau khi nhấn xoá để bỏ dấu, gõ tiếp có thể hiện ra phím &quot;z&quot; thừa (ví dụ &quot;quyetjzs&quot;)</li>
+<li>Chữ đã quay lại sửa (xoá lùi rồi gõ tiếp) được giữ nguyên như trên màn hình khi nhấn cách, không bị trả về phím gõ</li>]]></description>
+            <enclosure url="https://github.com/hnaht95/hooktype-dist/releases/download/v1.3.16/Hook-1.3.16.zip" length="2188515" type="application/octet-stream" sparkle:edSignature="y4i1QulMpBu/Ke4kTKm5Fw7DRNC3ijwDIUZ7YtmX+jD8+ojbXa+N4Pbg39vPOHbQhubZBNSE1u59ajyK6MvLDg=="/>
         </item>
     </channel>
 </rss>
