@@ -3,14 +3,20 @@
     <channel>
         <title>Hook</title>
         <item>
-            <title>1.3.17</title>
-            <pubDate>Thu, 17 Dec 2026 23:33:11 +0700</pubDate>
-            <sparkle:version>1.3.17</sparkle:version>
-            <sparkle:shortVersionString>1.3.17</sparkle:shortVersionString>
+            <title>1.3.18</title>
+            <pubDate>Sat, 19 Dec 2026 22:35:21 +0700</pubDate>
+            <sparkle:version>1.3.18</sparkle:version>
+            <sparkle:shortVersionString>1.3.18</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>Hook 1.3.17</h3>
-<li>Illustrator: gõ tiếng Việt bình thường trong hộp thoại như Save As (đặt tên file), không còn mất chữ khi gõ nhanh</li>]]></description>
-            <enclosure url="https://github.com/hnaht95/hooktype-dist/releases/download/v1.3.17/Hook-1.3.17.zip" length="2189039" type="application/octet-stream" sparkle:edSignature="cRnkHoBces98zkyv0hX0dYNTsm8Y4Xx7/iJgREAISzL686CZZzA9Oa/0XYM7yIq6TV9VvctYyWmJ4hfoeobCDg=="/>
+            <description><![CDATA[<h3>Hook 1.3.18</h3>
+<li>Gõ tắt: xoá lùi vào nội dung vừa bung ra (ví dụ &quot;Việt Nam&quot;) không còn làm chữ biến thành phím gõ (&quot;Vieet Nam&quot;)</li>
+<li>Sửa lỗi sửa dấu sai chỗ sau khi xoá hết một từ rồi gõ dấu cách</li>
+<li>Giữ phím tắt chuyển Việt/Anh không còn làm chế độ gõ đổi liên tục; ⌘⇧-click hay ⌃⇧⌘4 không còn đổi chế độ gõ</li>
+<li>Illustrator: không mất chữ đang gõ dở khi bộ gõ bị ngắt, và bấm chuột sau khi gõ ít bị khựng hơn</li>
+<li>Nhập gõ tắt từ file: dòng ngăn bằng tab có dấu &quot;:&quot; trong nội dung (đường link, giờ) được đọc đúng</li>
+<li>Khi quyền Accessibility bị tắt lúc Hook đang chạy, Hook báo ngay và tự chạy lại khi được cấp quyền</li>
+<li>Sửa một lỗi có thể làm Hook thoát đột ngột khi gặp chữ &quot;ẞ&quot;</li>]]></description>
+            <enclosure url="https://github.com/hnaht95/hooktype-dist/releases/download/v1.3.18/Hook-1.3.18.zip" length="2193997" type="application/octet-stream" sparkle:edSignature="Moyszra/D/60Wnyi7j581mWdk4miiXyiGc1/elRYlst8MNREGR+si3khy4wJvnEKuaChm20XIrVGgtsU26/kAw=="/>
         </item>
     </channel>
 </rss>
